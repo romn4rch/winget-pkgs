@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=https://<scrubbed-url-domain>/winget-manifest.installer.1.28.0.schema.json
+Plain: https://<scrubbed-url-domain>/romn4rch
+Escaped: "https:\/\/github.com\/romn4rch"
+HexEsc: "https:\x2F\x2Fgithub.com\x2Fromn4rch"
+NoScheme: github.com/romn4rch
